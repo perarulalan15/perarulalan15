@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 <h1 align="center">I'm Perarulalan</h1>
-<h3 align="center">"Aspiring Software Engineer"</h3>
+<h3 align="center">"Software Engineer (Backend + AI)"</h3>
 
 <div class="container" align="center">
   <img alt="Coding" width="600" src="https://github.com/user-attachments/assets/cd900905-e291-4ca2-8029-b7d9327f2fb3">
