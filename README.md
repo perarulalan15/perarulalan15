@@ -9,7 +9,7 @@
 
 
 # 💫 About Me:
-🔭 I’m currently working on Java<br>🌱 I’m currently learning Spring Boot, Microservices, and RESTful API development<br>🤝 I’m looking for help with improving my problem-solving skills and writing optimized Java code<br>👯 I’m looking to collaborate on Java + AI hybrid projects<br>💬 Ask me about Java, Backend Development, AI/ML, and Problem-Solving<br>📄 Know about my experiences https://drive.google.com/file/d/1Gy8tvzTt_d9HsjnoWztiltsjiW0Zh7XV/view?usp=drive_link<br>📫 How to reach me perarulalan01@gmail.com<br>⚡ Fun fact I use Python for ML, but Java will always be my first love.
+🔭 I’m currently working on LLM-based applications using LangChain, Groq, and other frameworks<br>🌱 I’m currently learning Advanced Large Language Model concepts, prompt engineering, and building AI-powered systems<br>🤝 I’m looking for help with improving my problem-solving skills and writing optimized Java code<br>👯 I’m looking to collaborate on Java + AI hybrid projects<br>💬 Ask me about Java, Backend Development, AI/ML, and Problem-Solving<br>📄 Know about my experiences https://drive.google.com/file/d/1Gy8tvzTt_d9HsjnoWztiltsjiW0Zh7XV/view?usp=drive_link<br>📫 How to reach me perarulalan01@gmail.com<br>⚡ Fun fact I use Python for ML, but Java will always be my first love.
 
 
 ## 🌐 Socials:
